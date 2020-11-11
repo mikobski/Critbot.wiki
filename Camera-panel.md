@@ -8,4 +8,5 @@
 * Image parameters:
   * Compression - **JPEG** (also PNG but not tested)
   * Expected aspect ratio - **16/9**
+
 Receiving data from camera and rendering received images are not synchronized. Depends on browser and environment config web app renders image more frequently than 30FPS.
