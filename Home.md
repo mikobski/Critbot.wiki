@@ -1,0 +1,3 @@
+# Cribot
+
+## Web app documentation
