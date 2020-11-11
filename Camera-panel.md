@@ -1,4 +1,3 @@
-# Camera panel
 ## Status
 * Web - **Implemented**
 * ROS - **Partially implemented**
